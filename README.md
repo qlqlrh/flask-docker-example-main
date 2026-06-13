@@ -2,6 +2,7 @@
 
 AWS Secrets Manager(`RDS_SECRET_ARN`)에서 RDS(PostgreSQL) 접속 정보를 읽어, 테스트용 게시판 API를 제공하는 Flask 앱입니다.
 
+
 ## Environment Variables
 
 - `RDS_SECRET_ARN` (required): Terraform이 ECS Task Definition에 주입한 Secrets Manager ARN
